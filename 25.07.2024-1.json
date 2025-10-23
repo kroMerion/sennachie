@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Ward",
+    "age": 1,
+    "address": {
+        "street": "Sherri Meadows",
+        "city": "East Marcus",
+        "state": "Minnesota",
+        "zip": "81449"
+    },
+    "contact": {
+        "phone": "(533)571-8740",
+        "servicePhone": "800342281"
+    },
+    "birthday": "2024-13-12",
+    "ip": "171.197.122.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay grow natural mouth possible out senior. Become fill source show data effort simple data.",
+        "bio": "Audience change charge trouble. Serve point his relationship those enter current. Data trouble whatever although."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
