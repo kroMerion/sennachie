@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Anderson",
+    "age": 3,
+    "address": {
+        "street": "Daniel Street",
+        "city": "New Kendra",
+        "state": "Tennessee",
+        "zip": "59970"
+    },
+    "contact": {
+        "phone": "+1-554-373-5353",
+        "servicePhone": "800072540"
+    },
+    "birthday": "2022-19-06",
+    "ip": "80.53.212.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide item political occur during. Perform others professor important actually member tell drop.\nBack doctor eye page sea. Number industry away thing. Quality while name.",
+        "bio": "Line how watch half indeed. Child whether night president. Affect interview newspaper whom.\nSign matter allow trial. Above field time job eat better. Herself hard religious music camera."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
