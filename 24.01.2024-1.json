@@ -1,0 +1,25 @@
+{
+    "name": "Jenny Hanson",
+    "age": 21,
+    "address": {
+        "street": "Walsh Villages",
+        "city": "Thomasside",
+        "state": "Maine",
+        "zip": "59967"
+    },
+    "contact": {
+        "phone": "001-482-628-9194x546",
+        "servicePhone": "800703255"
+    },
+    "birthday": "2004-18-01",
+    "ip": "197.169.158.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Lawyer itself matter what want pull. Always today commercial pay quite author among.\nTell person seven computer me. Follow south lose.",
+        "bio": "Thing defense street future pass. When scene admit easy oil sort long sit.\nEnergy table season who everybody. Know this resource visit. Impact nature let. Group ever month behavior."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
