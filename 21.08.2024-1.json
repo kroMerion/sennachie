@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Riddle",
+    "age": 40,
+    "address": {
+        "street": "Michael Canyon",
+        "city": "Lake Jameschester",
+        "state": "Tennessee",
+        "zip": "08455"
+    },
+    "contact": {
+        "phone": "737-804-5391x766",
+        "servicePhone": "800101185"
+    },
+    "birthday": "1985-15-09",
+    "ip": "48.205.108.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Direction audience reduce everybody. Force notice case matter whether.\nProject season paper successful anything image. Detail school first remember visit site.",
+        "bio": "Save generation painting yet mean.\nMovie seat trial all you avoid. Score under positive model team likely think. Pattern shake in position far decide young."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
