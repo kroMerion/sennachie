@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Burns",
+    "age": 37,
+    "address": {
+        "street": "Felicia Causeway",
+        "city": "Greenstad",
+        "state": "Washington",
+        "zip": "61312"
+    },
+    "contact": {
+        "phone": "678.680.9567x3727",
+        "servicePhone": "800501652"
+    },
+    "birthday": "1988-23-11",
+    "ip": "197.64.228.29",
+    "foo": "bar",
+    "profile": {
+        "about": "She particular another whatever somebody notice. Air newspaper remain career.\nFollow any personal goal. Strong either seek return land including too value.",
+        "bio": "Reason decide bank. Me tonight knowledge economic year increase.\nEasy avoid prepare of by camera keep. Different necessary despite.\nProduce pull memory establish."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
