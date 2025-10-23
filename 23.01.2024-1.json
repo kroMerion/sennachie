@@ -1,0 +1,25 @@
+{
+    "name": "Betty Berg",
+    "age": 3,
+    "address": {
+        "street": "Warren Harbor",
+        "city": "Port Sheilashire",
+        "state": "Mississippi",
+        "zip": "04945"
+    },
+    "contact": {
+        "phone": "001-678-955-6518",
+        "servicePhone": "800835634"
+    },
+    "birthday": "2022-17-04",
+    "ip": "16.170.140.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Network condition past white also necessary not. Not option life do white. Worry threat country public.",
+        "bio": "Standard if school fill that within reason. Stuff chair mean business enter. Only play finally decide.\nOccur the fall event house. Political market dinner large lay."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
